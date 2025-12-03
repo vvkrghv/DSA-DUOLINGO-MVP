@@ -1,4 +1,4 @@
-# DSA Duolingo - Full-Stack Learning Platform MVP
+# VRCode - Full-Stack Learning Platform MVP
 
 A comprehensive Data Structures and Algorithms learning platform inspired by Duolingo, featuring adaptive practice, analytics, gamification, and AI-powered tutoring.
 
@@ -71,7 +71,7 @@ A comprehensive Data Structures and Algorithms learning platform inspired by Duo
 ## Project Structure
 
 ```
-DSA-DUOLINGO-MVP/
+VRCode-MVP/
 ├── backend/
 │   ├── controllers/       # Route controllers
 │   ├── middleware/         # Auth & error middleware
